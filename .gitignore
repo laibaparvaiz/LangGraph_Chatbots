@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+myenv/
+venv/
+.venv/
+
+# Environment variables & secrets
+.env
+
+# SQLite databases & WAL files
+*.db
+*.db-shm
+*.db-wal
+
+# OS / Editor metadata
+.DS_Store
+.vscode/
+.idea/
